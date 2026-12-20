@@ -43,6 +43,7 @@ button.link{background:none;color:var(--accent);min-height:0;padding:0;font-size
 .more details p{margin:6px 0 0;font-size:15px;line-height:1.55;white-space:pre-line}
 button.say{background:none;color:var(--accent);border:1px solid var(--accent);min-height:40px;padding:6px 14px;font-size:14px;align-self:flex-start}
 button.say.on{background:var(--accent);color:#fff}
+.ytbox{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}.ytbox input{flex:1 1 200px;font:inherit;min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}.ytbox button{min-height:44px}
 button.sayall{min-height:44px;font-size:15px;align-self:flex-start}
 </style></head><body>
 <div class="wrap" id="lock">
@@ -103,6 +104,25 @@ function say(text, btn) {
 function sayText(s) { return s.title + ". " + (s.detail || s.note || ""); }
 function sayBtn(label, text) { const b = document.createElement("button"); b.type = "button"; b.className = "say"; b.textContent = label;
   b.addEventListener("click", e => { e.preventDefault(); e.stopPropagation(); say(text, b); }); return b; }
+// her own YouTube channel link, saved only on this phone
+function ytBox(id) {
+  const K2 = "pp-yt-" + id, box = document.createElement("div"); box.className = "ytbox";
+  box.addEventListener("click", e => e.stopPropagation());
+  let saved = ""; try { saved = localStorage.getItem(K2) || ""; } catch (e) {}
+  const ok = u => /^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be)\//i.test(u);
+  const draw = () => { box.replaceChildren();
+    if (saved) { const a = document.createElement("a"); a.className = "go"; a.href = saved; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = "▶ Open my channel ↗";
+      const ch = document.createElement("button"); ch.type = "button"; ch.className = "link"; ch.textContent = "Change";
+      ch.addEventListener("click", e => { e.preventDefault(); saved = ""; draw(); }); box.append(a, ch); return; }
+    const inp = document.createElement("input"); inp.type = "url"; inp.placeholder = "Paste your YouTube channel link"; inp.setAttribute("aria-label", "Your YouTube channel link");
+    const sv = document.createElement("button"); sv.type = "button"; sv.textContent = "Save";
+    const er = document.createElement("span"); er.className = "note";
+    sv.addEventListener("click", e => { e.preventDefault(); let u = inp.value.trim(); if (u && !/^https?:/i.test(u)) u = "https://" + u; u = u.replace(/^http:/i, "https:");
+      if (!ok(u)) { er.textContent = "That doesn't look like a YouTube link. Copy it from the YouTube app (Share → Copy link)."; return; }
+      saved = u; try { localStorage.setItem(K2, u); } catch (e) {} draw(); });
+    box.append(inp, sv, er); };
+  draw(); return box;
+}
 function today() { const d = new Date(); return (d.getMonth()+1) + "/" + d.getDate() + "/" + d.getFullYear(); }
 function isDone(s) { return s.done || !!T[s.id]; }
 function render() {
@@ -132,6 +152,9 @@ function render() {
       const ti = document.createElement("span"); ti.className = "title"; ti.textContent = s.title; t.append(ti);
       if (s.note) { const n = document.createElement("span"); n.className = "note"; n.textContent = s.note; t.append(n); }
       if (typeof s.link === "string" && /^(https:\/\/|tel:\+?[0-9]+$)/.test(s.link)) { const a = document.createElement("a"); a.className = "go"; a.href = s.link; if (!s.link.startsWith("tel:")) a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = (s.linkText || "Open the site") + (s.link.startsWith("tel:") ? "" : " ↗"); a.addEventListener("click", e => e.stopPropagation()); t.append(a); }
+      (Array.isArray(s.links) ? s.links : []).forEach(l => { if (typeof l.url !== "string" || !l.url.startsWith("https://")) return;
+        const a = document.createElement("a"); a.className = "go"; a.href = l.url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = (l.text || "Open") + " ↗"; a.addEventListener("click", e => e.stopPropagation()); t.append(a); });
+      if (s.input === "youtube") t.append(ytBox(s.id));
       (s.files || []).forEach(f => { const b = document.createElement("button"); b.type = "button"; b.className = "dl";
         b.textContent = "⬇ " + f.title; b.addEventListener("click", ev => { ev.preventDefault(); ev.stopPropagation(); download(f, b); }); t.append(b); });
       const when = s.done ? s.doneOn : T[s.id];
