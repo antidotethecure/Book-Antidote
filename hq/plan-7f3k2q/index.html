@@ -40,7 +40,7 @@ button.link{background:none;color:var(--accent);min-height:0;padding:0;font-size
 .err{color:var(--warn);min-height:1.2em;margin:0}
 .more{padding:0 14px 12px 50px;display:flex;flex-direction:column;gap:8px}
 .more details summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px;min-height:32px;display:flex;align-items:center}
-.more details p{margin:6px 0 0;font-size:15px;line-height:1.55}
+.more details p{margin:6px 0 0;font-size:15px;line-height:1.55;white-space:pre-line}
 button.say{background:none;color:var(--accent);border:1px solid var(--accent);min-height:40px;padding:6px 14px;font-size:14px;align-self:flex-start}
 button.say.on{background:var(--accent);color:#fff}
 button.sayall{min-height:44px;font-size:15px;align-self:flex-start}
@@ -115,7 +115,7 @@ function render() {
   Object.entries(D.phases).forEach(([ph, name]) => {
     const list = S.filter(s => String(s.phase) === ph); if (!list.length) return;
     const sec = document.createElement("section"), head = document.createElement("div"); head.className = "head";
-    const h = document.createElement("h2"); h.textContent = ph + ". " + name;
+    const h = document.createElement("h2"); h.textContent = (ph === "0" ? "" : ph + ". ") + name;
     const c = document.createElement("span"); c.className = "count"; c.textContent = list.filter(isDone).length + " / " + list.length;
     head.append(h, c);
     const ul = document.createElement("ul");
@@ -131,7 +131,7 @@ function render() {
       const t = document.createElement("span"); t.className = "txt";
       const ti = document.createElement("span"); ti.className = "title"; ti.textContent = s.title; t.append(ti);
       if (s.note) { const n = document.createElement("span"); n.className = "note"; n.textContent = s.note; t.append(n); }
-      if (typeof s.link === "string" && s.link.startsWith("https://")) { const a = document.createElement("a"); a.className = "go"; a.href = s.link; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = (s.linkText || "Open the site") + " ↗"; a.addEventListener("click", e => e.stopPropagation()); t.append(a); }
+      if (typeof s.link === "string" && /^(https:\/\/|tel:\+?[0-9]+$)/.test(s.link)) { const a = document.createElement("a"); a.className = "go"; a.href = s.link; if (!s.link.startsWith("tel:")) a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = (s.linkText || "Open the site") + (s.link.startsWith("tel:") ? "" : " ↗"); a.addEventListener("click", e => e.stopPropagation()); t.append(a); }
       (s.files || []).forEach(f => { const b = document.createElement("button"); b.type = "button"; b.className = "dl";
         b.textContent = "⬇ " + f.title; b.addEventListener("click", ev => { ev.preventDefault(); ev.stopPropagation(); download(f, b); }); t.append(b); });
       const when = s.done ? s.doneOn : T[s.id];
@@ -139,7 +139,7 @@ function render() {
       lab.append(cb, t); li.append(lab);
       if (s.detail) { const m = document.createElement("div"); m.className = "more";
         const d = document.createElement("details"), sm = document.createElement("summary"), pp = document.createElement("p");
-        sm.textContent = "Explain this step"; pp.textContent = s.detail; d.append(sm, pp);
+        sm.textContent = s.detailLabel || "Explain this step"; pp.textContent = s.detail; d.open = !!s.detailOpen; d.append(sm, pp);
         m.append(sayBtn("🔊 Read it to me", sayText(s)), d); li.append(m); }
       ul.append(li);
     });
