@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARRT limited scope pre-test</title>
+<meta name="claude:search" content="A study guide and practice test for the ARRT Limited Scope of Practice in Radiography exam. It breaks down the official exam blueprint by section, gives a cheat sheet of key facts for patient care, radiation safety, image production and positioning, and runs a scored multiple-choice pre-test with an explanation for every answer. Like a board-review question bank or flashcard quiz for X-ray techs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaf0);--mute:light-dark(#535866,#9aa1b2);--line:light-dark(#dde0e7,#2a2f3a);--card:light-dark(#f5f6f9,#171b23);--red:light-dark(#c1121f,#ff5a63);--blue:light-dark(#0b4f8a,#6fb3ff);--ok:light-dark(#1d6b3a,#5fd18a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Literata,Georgia,serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+.w{max-width:1240px;margin:0 auto;padding:0 18px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.05;margin:0 0 12px;font-weight:700}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0 0 10px}
+h3{font-size:20px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:70ch}
+.mute{color:var(--mute)}
+header{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:34px;align-items:center}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
+.plate{background:var(--card);border:1px solid var(--line);padding:18px 18px 14px}
+.plate h3{font-size:16px;color:var(--mute);font-weight:600}
+.row{display:grid;grid-template-columns:11.5em minmax(0,1fr) 3em;gap:10px;align-items:center;margin:9px 0;font-size:15px}
+.bar{height:22px;background:var(--line);position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--blue)}
+.bar i.r{background:var(--red)}
+.row b{text-align:end}
+.sub{padding-inline-start:1em;font-size:14px;color:var(--mute)}
+.sub .bar{height:12px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin:14px 0 0;font-size:15px}
+.facts span b{color:var(--red)}
+.btn{font:inherit;font-size:16px;font-weight:600;min-height:44px;padding:8px 18px;border:2px solid var(--blue);background:var(--blue);color:light-dark(#fff,#0f1217);cursor:pointer}
+.btn.o{background:transparent;color:var(--blue)}
+.btn:focus-visible,.opt:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+select{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+nav.scroll{display:flex;gap:18px;white-space:nowrap;padding:12px 18px;border-bottom:1px solid var(--line);font-size:15px}
+nav a{color:var(--blue);text-decoration:none;font-weight:600}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:5}}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+section{padding:34px 0;border-bottom:1px solid var(--line)}
+#quiz{background:var(--card);border:1px solid var(--line);padding:20px;margin-top:6px}
+.qmeta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.prog{height:6px;background:var(--line);margin:8px 0 16px}.prog i{display:block;height:100%;background:var(--red)}
+.q{font-size:19px;font-weight:600;margin:0 0 14px;max-width:none}
+.opt{display:block;width:100%;text-align:start;font:inherit;font-size:16px;min-height:48px;padding:10px 14px;margin:0 0 8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.opt:hover{border-color:var(--blue)}
+.opt.right{border:2px solid var(--ok);background:light-dark(#e9f6ee,#12271a)}
+.opt.wrong{border:2px solid var(--red);background:light-dark(#fbeaeb,#2a1416)}
+.exp{border-inline-start:4px solid var(--blue);padding:8px 14px;margin:12px 0 0;background:var(--bg)}
+.exp b{color:var(--blue)}
+.res .row{grid-template-columns:13em minmax(0,1fr) 4.5em}
+.big{font-size:clamp(40px,8vw,64px);font-weight:700;line-height:1;color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);padding:16px 18px}
+.card ul{margin:6px 0 0;padding-inline-start:1.1em;font-size:15.5px}
+.card li{margin:4px 0}
+.card .w8{font-size:14px;color:var(--red);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:start;vertical-align:top}
+footer{padding:26px 0 40px;font-size:14px;color:var(--mute)}
+@media(max-width:600px){.row{grid-template-columns:8.5em minmax(0,1fr) 2.6em;font-size:14px}.res .row{grid-template-columns:8.5em minmax(0,1fr) 4em}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.prog i{transition:width .3s}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+ <div class="w top">
+  <div>
+   <h1>ARRT limited scope X-ray: break it down, then test yourself</h1>
+   <p>Everybody takes the <b>Core</b> (100 scored questions, 1 hr 55 min), plus a procedure module for each body area on the license. <b>Safety is 40% of the Core</b> and image production is 42%, so most of your study time goes there.</p>
+   <p class="mute">Scaled score of 75 or higher passes in most states. Your state sets the passing score, so confirm it.</p>
+   <div class="btns">
+    <select id="pick" aria-label="Which questions">
+     <option value="all">Full pre-test (all 91)</option>
+     <option value="core">Core only (61)</option>
+     <option value="Patient care">Patient care</option>
+     <option value="Radiation physics & biology">Radiation physics & biology</option>
+     <option value="Radiation protection">Radiation protection</option>
+     <option value="Image acquisition & evaluation">Image acquisition & evaluation</option>
+     <option value="Equipment operation & QA">Equipment operation & QA</option>
+     <option value="Chest">Chest module</option>
+     <option value="Extremities">Extremities module</option>
+     <option value="Spine">Spine module</option>
+     <option value="Skull/sinuses">Skull/sinuses module</option>
+    </select>
+    <button class="btn" id="go" type="button">Start the test</button>
+   </div>
+  </div>
+  <div class="plate" aria-label="Exam blueprint">
+   <h3>Core exam: 100 scored questions</h3>
+   <div id="blue"></div>
+   <h3 style="margin-top:16px">Procedure modules (you take the ones on your license)</h3>
+   <div id="mods"></div>
+   <div class="facts"><span><b>+15</b> unscored pilot questions in the Core</span><span><b>+5</b> unscored in each module</span></div>
+  </div>
+ </div>
+</header>
+<nav class="scroll w" aria-label="Sections"><a href="#test">Pre-test</a><a href="#sheet">Cheat sheet</a><a href="#numbers">Numbers to memorize</a><a href="#plan">Study plan</a></nav>
+
+<main class="w">
+<section id="test">
+ <h2>Pre-test</h2>
+ <p class="mute">Pick a section above, or run the whole thing. You see whether you're right as soon as you pick an answer, plus why. Missed questions can be retaken at the end.</p>
+ <div id="quiz"><p>Hit <b>Start the test</b> at the top. Your first run tells you which section to study first.</p></div>
+</section>
+
+<section id="sheet">
+ <h2>Cheat sheet: what each section actually tests</h2>
+ <div class="grid" id="cards"></div>
+</section>
+
+<section id="numbers">
+ <h2>Numbers to memorize</h2>
+ <p class="mute">These show up again and again. Know them cold.</p>
+ <table class="stack"><thead><tr><th>Topic</th><th>Number</th><th>Why it matters</th></tr></thead><tbody id="nums"></tbody></table>
+</section>
+
+<section id="plan">
+ <h2>Study plan: 3 weeks</h2>
+ <div id="steps"></div>
+</section>
+</main>
+<footer class="w">Blueprint from the ARRT Limited Scope of Practice in Radiography content specifications (board approved January 2022, in effect since January 1, 2023; ARRT has proposed a revision for 2028). The practice questions are written to match that blueprint. They are not actual ARRT exam questions.</footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const CORE = [["Patient care",18,"r"],["Safety",40,"r",[["Radiation physics & biology",12],["Radiation protection",28]]],["Image production",42,"",[["Image acquisition & evaluation",20],["Equipment operation & QA",22]]]];
+const MODS = [["Chest",20,"25 min"],["Extremities",25,"30 min"],["Skull/sinuses",20,"25 min"],["Spine",25,"30 min"],["Podiatric",20,"25 min"]];
+const bar = (name, n, max, cls, sub) => `<div class="row${sub ? " sub" : ""}"><span>${name}</span><div class="bar"><i class="${cls}" style="width:${n / max * 100}%"></i></div><b>${n}</b></div>`;
+$("blue").innerHTML = CORE.map(([n, q, c, s]) => bar(n, q, 42, c) + (s || []).map(([a, b]) => bar(a, b, 42, c, 1)).join("")).join("");
+$("mods").innerHTML = MODS.map(([n, q, t]) => bar(`${n} · ${t}`, q, 25, "")).join("");
+
+// [section, question, choices, answer index, why]
+const Q = [
+["Patient care","What is the single most effective way to stop the spread of infection in the X-ray room?",["Wearing a lead apron","Hand hygiene","Wearing a mask for every patient","Cleaning the table once a day"],1,"Hand hygiene (washing or alcohol rub) before and after every patient breaks the chain of infection more than anything else."],
+["Patient care","Before any exam, how many patient identifiers do you confirm?",["One","Two","Three","None if the order is correct"],1,"Two identifiers, usually full name and date of birth. Room number is never an identifier."],
+["Patient care","A patient with known tuberculosis needs a chest X-ray. Which precaution do you use?",["Contact precautions","Droplet precautions with a surgical mask","Airborne precautions with an N95 respirator","Standard precautions only"],2,"TB spreads through the air in tiny particles, so it needs airborne precautions: N95 respirator for you, surgical mask on the patient."],
+["Patient care","A patient with C. diff or MRSA calls for which precautions?",["Airborne","Contact","Droplet","Reverse isolation"],1,"C. diff and MRSA spread by touch, so it's contact precautions: gown and gloves. C. diff also needs soap and water, because alcohol rub doesn't kill its spores."],
+["Patient care","A patient feels faint and dizzy while standing for a chest X-ray. What do you do first?",["Finish the exposure quickly","Have them sit or lie down, legs raised if lying","Give them water and keep going","Leave to get the radiologist"],1,"Pre-syncope: get them down safely first to prevent a fall, lying flat with legs raised if possible, then call for help."],
+["Patient care","A patient starts having a seizure on the table. You should:",["Hold them down so they don't move","Put something in their mouth","Keep them from falling or hitting things, and call for help","Leave the room"],2,"Protect them from injury and call for help. Never restrain them and never put anything in their mouth. Time the seizure."],
+["Patient care","Normal adult resting pulse rate is:",["40 to 60 beats per minute","60 to 100 beats per minute","100 to 140 beats per minute","12 to 20 beats per minute"],1,"60 to 100 bpm is normal for an adult. 12 to 20 is the normal breathing rate."],
+["Patient care","A diabetic patient becomes shaky, sweaty and confused while waiting. This most likely means:",["High blood sugar (hyperglycemia)","Low blood sugar (hypoglycemia)","A stroke","An allergic reaction"],1,"Shaky, sweaty and confused points to low blood sugar. Get help and give fast sugar, like juice, if the patient can swallow."],
+["Patient care","When moving a patient from a wheelchair to the table, you should:",["Unlock the wheels so the chair can move","Lock the wheels and lead with the patient's stronger side","Lift the patient by the arms","Have the patient step up on the footrests"],1,"Lock the wheels, raise the footrests out of the way, and move toward the patient's stronger side."],
+["Patient care","A patient refuses the exam after you explain it. You should:",["Do it anyway because the doctor ordered it","Respect the refusal and notify the ordering provider or supervisor","Ask a family member to sign instead","Do only one view"],1,"A competent adult has the right to refuse. Don't proceed. Document it and tell the supervisor or ordering provider."],
+["Patient care","Good body mechanics when lifting means:",["Bend at the waist and keep your legs straight","Keep a wide base, bend your knees, keep the load close","Twist your body to move faster","Hold the load at arm's length"],1,"Wide base of support, bend at the knees and hips, keep the load close to your body, and don't twist."],
+
+["Radiation physics & biology","Most of the X-rays in the diagnostic beam are made by:",["Characteristic interactions","Bremsstrahlung (braking) interactions","Compton scatter","Photoelectric absorption"],1,"Most of the beam is bremsstrahlung, made when electrons slow down near the nucleus of the anode atoms. About 99% of the electrons' energy becomes heat."],
+["Radiation physics & biology","Which interaction is the main source of scatter that fogs the image and exposes the technologist?",["Photoelectric absorption","Compton scatter","Coherent scatter","Pair production"],1,"Compton scatter. The photon bounces off an outer-shell electron and keeps traveling in a new direction, toward the image or toward you."],
+["Radiation physics & biology","Photoelectric absorption in the patient:",["Produces most of the image fog","Gives image contrast and adds to patient dose","Only happens above 1 MeV","Is the main source of exposure to the technologist"],1,"In photoelectric absorption the photon is completely absorbed. That makes contrast (white bone) but it all goes into patient dose."],
+["Radiation physics & biology","Which cells are the MOST sensitive to radiation?",["Nerve cells","Muscle cells","Lymphocytes and other rapidly dividing, immature cells","Mature red blood cells"],2,"Law of Bergonié and Tribondeau: young, rapidly dividing, unspecialized cells are most sensitive. Lymphocytes top the list; nerve and muscle cells are among the least sensitive."],
+["Radiation physics & biology","Cancer caused by radiation is an example of a:",["Deterministic effect with a threshold","Stochastic effect: the chance rises with dose, with no safe threshold","Tissue reaction that always shows up within days","Effect that only happens above 2 Gy"],1,"Stochastic effects (cancer, genetic effects) are about probability: more dose, higher chance, no threshold. Deterministic effects, like skin redness or cataracts, have a threshold and get more severe with dose."],
+["Radiation physics & biology","Most radiation damage to cells happens through:",["Direct hits on DNA","Indirect action: radiation breaks up water and forms free radicals","Heat from the beam","Magnetic fields"],1,"The body is mostly water. Indirect action (radiolysis of water forming free radicals) causes most of the damage from X-rays."],
+["Radiation physics & biology","Which unit measures effective dose, the dose that relates to overall risk?",["Gray (Gy)","Sievert (Sv)","Coulomb per kilogram","Becquerel"],1,"Sievert (or mSv) is effective/equivalent dose and is used for dose limits. Gray is absorbed dose. C/kg (air kerma) is exposure in air."],
+
+["Radiation protection","What are the three cardinal principles of radiation protection?",["kVp, mAs, distance","Time, distance, shielding","Collimation, filtration, grids","Speed, accuracy, documentation"],1,"Time, distance, shielding: minimize time near the source, maximize distance, and put shielding between you and the source. Together with ALARA."],
+["Radiation protection","You step from 2 feet to 4 feet away from a source. Your exposure becomes:",["One half","One quarter","Double","The same"],1,"Inverse square law: doubling the distance cuts intensity to (1/2)² = 1/4."],
+["Radiation protection","The annual occupational effective dose limit for a radiation worker is:",["1 mSv","5 mSv","50 mSv","150 mSv"],2,"50 mSv (5 rem) per year. 1 mSv is the limit for the general public. 150 mSv is the lens of the eye limit."],
+["Radiation protection","Once a worker declares a pregnancy, the monthly dose limit to the embryo/fetus is:",["0.5 mSv","5 mSv","50 mSv","1 mSv per week"],0,"0.5 mSv per month (5 mSv for the whole pregnancy). The second monitor is worn at waist level, under the apron."],
+["Radiation protection","Where is the main personnel dosimeter worn when you wear a lead apron?",["Under the apron at the waist","At the collar, outside the apron","On your wrist","Clipped to the X-ray tube"],1,"At collar level outside the apron, which estimates dose to the head, neck and eyes. A pregnancy badge goes at the waist under the apron."],
+["Radiation protection","Which change lowers patient dose the most for the same image quality?",["Lower kVp, higher mAs","Higher kVp, lower mAs","Removing collimation","Shorter SID"],1,"Higher kVp makes the beam more penetrating, so you can lower mAs. Less radiation is absorbed by the patient."],
+["Radiation protection","Why is aluminum filtration placed in the X-ray beam?",["To sharpen the image","To remove low-energy photons that only add skin dose","To increase contrast","To cool the tube"],1,"Low-energy photons can't reach the image. They just get absorbed in the skin. Filtration (at least 2.5 mm Al equivalent above 70 kVp) removes them."],
+["Radiation protection","Tight collimation to the area of interest:",["Increases patient dose","Reduces patient dose and reduces scatter","Has no effect on scatter","Is only needed for children"],1,"A smaller field means less tissue irradiated: lower dose and less scatter, which also improves contrast."],
+["Radiation protection","A patient can't hold still for a hand X-ray. Who should hold them if immobilizers fail?",["You, the technologist","A pregnant family member","A non-pregnant family member or escort wearing a lead apron and gloves","Another tech, every time"],2,"Use immobilization devices first. If someone must hold, it's a non-occupational adult who isn't pregnant, wearing lead, and never routinely the radiographer."],
+["Radiation protection","Lead aprons used for radiography must be at least:",["0.05 mm lead equivalent","0.25 mm lead equivalent","5 mm lead equivalent","1 inch of lead"],1,"The required minimum is 0.25 mm lead equivalent; 0.5 mm is common and is the standard for fluoroscopy."],
+["Radiation protection","The annual dose limit for the general public (frequent exposure) is:",["0.1 mSv","1 mSv","10 mSv","50 mSv"],1,"1 mSv per year for frequent public exposure, 5 mSv for infrequent. Students under 18 are also limited to 1 mSv per year."],
+["Radiation protection","Before X-raying a female patient of childbearing age, you should:",["Skip shielding","Ask about and document possible pregnancy (LMP)","Always use 2 extra views","Only use AEC"],1,"Ask about possible pregnancy and the first day of the last menstrual period, and document it, before exposing. Follow your facility's policy if she might be pregnant."],
+["Radiation protection","For a scoliosis series, the PA projection is preferred because it:",["Shows more ribs","Greatly lowers dose to the breasts and thyroid","Is faster to position","Uses less kVp"],1,"In a PA projection the breasts are farthest from the tube, so their dose drops a lot. Important because scoliosis patients are often young and get repeat exams."],
+["Radiation protection","An occupational dose report shows a reading above normal. What is the right step?",["Ignore it unless it's over 50 mSv","Review it with the radiation safety officer and find the cause","Stop wearing the badge","Wear the badge under the apron"],1,"Report and review unusual readings with the radiation safety officer (RSO) to find the cause and keep doses ALARA."],
+["Radiation protection","Primary protective barriers (walls the beam can hit directly) usually need:",["1/32 inch lead","1/16 inch lead","No lead","1 inch of lead"],1,"Primary barriers: 1/16 inch (1.6 mm) lead, usually 7 feet high. Secondary barriers (scatter/leakage only): 1/32 inch (0.8 mm)."],
+["Radiation protection","Which person has the LOWEST annual dose limit?",["A technologist","A pregnant technologist's embryo (per month)","A member of the public","A student over 18"],1,"The embryo/fetus limit is 0.5 mSv per month, lower than any other limit."],
+["Radiation protection","ALARA stands for:",["As Low As Reasonably Achievable","Always Limit All Radiation Areas","As Long As Required Always","Average Level Allowed by Regulatory Agencies"],0,"As Low As Reasonably Achievable: keep every dose as low as you reasonably can, even below the legal limits."],
+
+["Image acquisition & evaluation","Which factor mainly controls the QUANTITY of X-rays (how many photons)?",["kVp","mAs","SID","Focal spot size"],1,"mAs (mA × time) controls quantity. kVp controls quality: the energy and penetrating power of the beam."],
+["Image acquisition & evaluation","To keep the same exposure, if you raise kVp by 15% you should:",["Double the mAs","Cut the mAs in half","Keep the mAs the same","Raise the mAs 15%"],1,"15% rule: a 15% kVp increase roughly doubles exposure to the image receptor, so halve the mAs to keep it the same."],
+["Image acquisition & evaluation","The technique is 10 mAs at 40 inches SID. You change to 72 inches. About what mAs keeps the same exposure?",["5.5 mAs","18 mAs","32 mAs","10 mAs"],2,"Density maintenance formula: new mAs = 10 × (72² ÷ 40²) = 10 × 3.24 ≈ 32 mAs."],
+["Image acquisition & evaluation","Which change IMPROVES spatial resolution (sharpness)?",["Increase OID","Decrease SID","Use the small focal spot","Use a longer exposure time"],2,"Sharpness improves with a small focal spot, long SID, short OID, and no motion."],
+["Image acquisition & evaluation","Magnification is reduced by:",["Shorter SID and longer OID","Longer SID and shorter OID","Larger focal spot","Higher kVp"],1,"Magnification = SID ÷ SOD. Keep the part close to the receptor (low OID) and use a long SID."],
+["Image acquisition & evaluation","Blur on a chest image from breathing is best prevented by:",["Longer exposure time","Clear breathing instructions and a short exposure time","Higher OID","Using a grid"],1,"Motion is the biggest cause of blur. Give clear breathing instructions, use the shortest exposure time, and immobilize."],
+["Image acquisition & evaluation","A grainy, noisy (mottled) digital image usually means:",["Too much mAs","Not enough mAs reaching the receptor","Too much collimation","Wrong patient ID"],1,"Quantum mottle/noise means too few photons reached the receptor. Processing can fix brightness but not noise."],
+["Image acquisition & evaluation","In digital imaging, image brightness and contrast on the monitor are adjusted by:",["Changing kVp after the exposure","Window level (brightness) and window width (contrast)","The grid ratio","The anode heel effect"],1,"Window level sets brightness; window width sets contrast. kVp still affects how the image is formed, but display is adjusted with windowing."],
+["Image acquisition & evaluation","A deviation index (DI) of 0 means:",["The exposure was exactly on target","The image is double exposed","The detector failed","Patient dose was zero"],0,"DI 0 = right on target. About +1 is 26% over, −1 is about 20% under, +3 is about double."],
+["Image acquisition & evaluation","Elongation or foreshortening of a body part is caused by:",["Motion","Misalignment of the tube, part and image receptor","Low mAs","The wrong grid ratio"],1,"Shape distortion comes from the tube, part and receptor not being aligned (angled tube, angled part or angled receptor)."],
+["Image acquisition & evaluation","The anode heel effect means the beam is stronger on the:",["Anode side","Cathode side","Left side","It's the same everywhere"],1,"Intensity is higher on the cathode side. Put the thicker part under the cathode (for example, the hip end of a femur)."],
+["Image acquisition & evaluation","A grid is generally recommended when the part is thicker than about:",["2 cm","5 cm","10 cm","25 cm"],2,"Use a grid for parts over about 10 cm thick and techniques over about 60 kVp, where scatter becomes significant."],
+
+["Equipment operation & QA","Going from no grid to an 8:1 grid, about how much must mAs increase?",["Same mAs","Two times","Four times","Six times"],2,"Grid conversion factors: no grid 1, 5:1 = 2, 6:1 = 3, 8:1 = 4, 12:1 = 5, 16:1 = 6."],
+["Equipment operation & QA","Lighter density across one side of the image with a focused grid usually means:",["Patient motion","Grid cutoff from off-center or off-level alignment","Too much kVp","A dirty screen"],1,"Grid cutoff: the grid absorbs primary beam. Causes: off-level, off-center, off-focus (wrong SID) or upside-down focused grid."],
+["Equipment operation & QA","With automatic exposure control (AEC), the exposure ends when:",["The backup timer always ends it","A preset amount of radiation reaches the selected detectors (ionization chambers)","The tech lets go of the button","The anode stops spinning"],1,"The AEC chambers measure radiation reaching the receptor and stop the exposure at a preset level. The backup timer only protects if something goes wrong."],
+["Equipment operation & QA","Using AEC, the part is positioned off the selected chamber over a thin area. The image will most likely be:",["Overexposed / too much dose","Underexposed","Perfect","Cut off by the grid"],1,"If a chamber reads a thin or empty area it fills fast and cuts the exposure short, so the area of interest is underexposed."],
+["Equipment operation & QA","The collimator light field must line up with the X-ray field within:",["2% of the SID","10% of the SID","1 inch at any distance","5% of the field size"],0,"Light field and X-ray field must match within 2% of the SID. This is checked in routine QC."],
+["Equipment operation & QA","In an indirect flat-panel DR detector, X-rays are first converted to:",["Light, by a scintillator such as cesium iodide","Charge, by amorphous selenium","Heat","Sound"],0,"Indirect DR: scintillator (CsI or gadolinium oxysulfide) turns X-rays into light, then photodiodes and TFTs turn light into an electric signal. Direct DR uses amorphous selenium."],
+["Equipment operation & QA","A CR imaging plate stores the image in:",["A photostimulable phosphor that's read out by a laser","A film emulsion","An amorphous selenium layer","A TFT array"],0,"CR uses a photostimulable phosphor (PSP) plate. A laser in the reader releases the stored energy as light."],
+["Equipment operation & QA","Lead aprons and gloves should be inspected for cracks:",["Never","Once a year at minimum","Every 10 years","Only when they look damaged"],1,"Check shielding accessories at least yearly, using fluoroscopy or radiography to find hidden cracks."],
+["Equipment operation & QA","Most of the energy in an X-ray tube is turned into:",["X-rays","Heat","Light","Electricity"],1,"About 99% becomes heat, less than 1% becomes X-rays. That's why tube warm-up and heat limits matter."],
+["Equipment operation & QA","Why use the small focal spot?",["To lower patient dose","For finer detail on small parts like hands and feet","To handle bigger heat loads","To speed up the exposure"],1,"The small focal spot gives sharper detail, but handles less heat. Use it for small, thin parts at lower mA."],
+["Equipment operation & QA","Before the first exposure of the day on a cold tube you should:",["Use maximum technique right away","Do the manufacturer's warm-up procedure","Skip it if the room is warm","Turn off the collimator"],1,"Warm-up exposures heat the anode gradually so it doesn't crack. Follow the manufacturer's procedure."],
+["Equipment operation & QA","Wavy moiré lines across a CR image are usually caused by:",["Patient motion","Stationary grid lines lining up with the scanner's readout direction","Too much kVp","A hot tube"],1,"Moiré (aliasing) happens when stationary grid lines run parallel to the CR reader's scan lines."],
+["Equipment operation & QA","The standard SID for most table exams is:",["24 inches","40 inches (100 cm)","72 inches","120 inches"],1,"40 inches (100 cm) for most table and Bucky exams; 72 inches (180 cm) for erect chests and lateral C-spines."],
+["Equipment operation & QA","Repeat analysis is used to:",["Punish techs","Find the causes of repeated images and lower patient dose","Order new equipment","Test the backup timer"],1,"Repeat analysis tracks why images are repeated (positioning, exposure, motion) so you can fix the cause and cut extra dose."],
+
+["Chest","A routine PA chest is done at what SID?",["40 inches","56 inches","72 inches","100 inches"],2,"72 inches (180 cm) reduces heart magnification and makes the image sharper."],
+["Chest","For a PA chest, the shoulders are rolled forward to:",["Show the clavicles better","Move the scapulae out of the lung fields","Lower the dose","Raise the diaphragm"],1,"Rolling the shoulders forward moves the scapulae lateral, out of the lungs."],
+["Chest","How do you know a PA chest isn't rotated?",["The clavicles are horizontal","The sternoclavicular (SC) joints are equidistant from the spine","The heart is in the middle","You can see 6 ribs"],1,"Equal distance from each SC joint to the spinous processes means no rotation."],
+["Chest","Full inspiration on a PA chest shows how many posterior ribs above the diaphragm?",["6","8","At least 10","14"],2,"At least 10 posterior ribs above the diaphragm means a good deep breath. Expose on the second full inspiration."],
+["Chest","Why is the routine lateral chest taken with the LEFT side against the receptor?",["It's easier","To reduce magnification of the heart","To show the liver","To lower the dose"],1,"The heart sits to the left, so left side to the receptor keeps it closer and less magnified."],
+["Chest","Chest X-rays are taken upright whenever possible to:",["Make the patient comfortable","Show air-fluid levels and let the diaphragm drop","Use a lower kVp","Avoid using a grid"],1,"Upright lets the diaphragm move down for more lung, and shows air-fluid levels and free air."],
+["Chest","To show fluid in the right pleural space on a patient who can't stand, use:",["Left lateral decubitus","Right lateral decubitus","AP lordotic","Supine AP"],1,"Fluid goes down, so put the affected side DOWN: right lateral decubitus. For free air, put the affected side UP."],
+["Chest","The AP lordotic projection is used to see the:",["Diaphragm","Lung apices without the clavicles in the way","Heart size","Ribs below the diaphragm"],1,"The AP lordotic projects the clavicles above the apices so the tops of the lungs show clearly."],
+
+["Extremities","For a PA hand, the central ray goes to:",["The wrist","The 3rd metacarpophalangeal (MCP) joint","The tip of the middle finger","The 1st MCP joint"],1,"CR perpendicular to the 3rd MCP joint."],
+["Extremities","To best see the scaphoid, the wrist is placed in:",["Radial deviation","Ulnar deviation","Full flexion","Lateral position"],1,"Ulnar deviation opens up the scaphoid so it isn't foreshortened. It's the most commonly fractured carpal bone."],
+["Extremities","For a lateral elbow, the elbow is flexed:",["0°","45°","90°","180°"],2,"90° flexion with the humerus and forearm flat on the same plane."],
+["Extremities","For an AP mortise view of the ankle, the leg is rotated internally about:",["5°","15 to 20°","45°","90°"],1,"15 to 20° internal rotation opens the whole ankle mortise (joint space) evenly."],
+["Extremities","For an AP (dorsoplantar) foot, the central ray is angled:",["10° toward the heel (posterior)","10° toward the toes","45° medially","Not angled"],0,"Angle 10° toward the heel, centered at the base of the 3rd metatarsal, so the beam is perpendicular to the metatarsals."],
+["Extremities","For a long bone like the tibia/fibula, the image must include:",["Only the area of pain","Both the knee and ankle joints","Only the ankle","Only the knee"],1,"Long bone exams include both joints (at least the one nearest the injury, but both is standard)."],
+["Extremities","For a lateral knee, the knee is flexed:",["0°","20 to 30°","60°","90°"],1,"20 to 30° flexion keeps the joint relaxed. Angle the CR 5 to 7° cephalad so the condyles overlap."],
+["Extremities","An AP shoulder in external rotation shows which structure in profile?",["Lesser tubercle","Greater tubercle","Coracoid process","Acromion"],1,"External rotation puts the greater tubercle in profile on the lateral side. Internal rotation shows the lesser tubercle."],
+
+["Spine","For an AP axial cervical spine, the central ray is angled:",["15 to 20° cephalad","15 to 20° caudad","45°","Not angled"],0,"15 to 20° cephalad opens the intervertebral disk spaces of the lower C-spine."],
+["Spine","The lateral cervical spine is taken at 72 inches SID to:",["Lower dose","Make up for the large OID from the shoulders and reduce magnification","Show the dens","Avoid using a grid"],1,"The shoulders create distance between the spine and receptor. A 72-inch SID reduces magnification. Depress the shoulders to show C7."],
+["Spine","The open-mouth view of the C-spine shows:",["C7 and T1","C1 and the dens of C2","The intervertebral foramina","The disk spaces of C3 to C7"],1,"The open-mouth (AP C1-C2) view shows the atlas and the dens (odontoid) of C2."],
+["Spine","Cervical spine oblique views mainly show the:",["Zygapophyseal joints","Intervertebral foramina","Spinous processes","Vertebral bodies only"],1,"C-spine obliques at 45° show the intervertebral foramina. On lumbar obliques you're looking at the zygapophyseal joints instead."],
+["Spine","On a lumbar oblique, the 'Scottie dog's' neck represents the:",["Pedicle","Pars interarticularis","Spinous process","Transverse process"],1,"The neck of the Scottie dog is the pars interarticularis. A break there (spondylolysis) looks like a collar on the dog."],
+["Spine","For lumbar obliques, the body is rotated about:",["15°","45°","60°","90°"],1,"45° shows the zygapophyseal joints. For posterior obliques (RPO/LPO), the joints closest to the receptor are the ones shown."],
+["Spine","When C7 and T1 are hidden by the shoulders on the lateral, you can do a:",["Swimmer's lateral","AP lordotic","Open-mouth view","Ferguson view"],0,"The swimmer's (Twining) lateral: one arm up, the other down, to get the shoulders off C7-T1."],
+["Spine","A lateral thoracic spine with the patient breathing softly during a long exposure is used to:",["Lower kVp","Blur out the ribs and lung markings so the vertebrae show better","Make it faster","Avoid AEC"],1,"Breathing technique (long exposure, slow breathing) blurs ribs and lung markings so the vertebrae stand out."],
+
+["Skull/sinuses","Sinus X-rays are always done with the patient upright to:",["Lower dose","Show air-fluid levels","Make positioning easier","Reduce magnification"],1,"Upright shows air-fluid levels, which point to sinusitis or trauma. A horizontal beam is required."],
+["Skull/sinuses","For the Waters (parietoacanthial) view, the OML forms what angle with the receptor?",["15°","37°","45°","90°"],1,"OML at 37°, mentomeatal line perpendicular. The petrous ridges land just below the maxillary sinuses."],
+["Skull/sinuses","For a PA Caldwell, the CR is angled 15° caudad. The petrous ridges should project:",["Over the maxillary sinuses","In the lower third of the orbits","Above the orbits","Below the chin"],1,"On a correct 15° Caldwell the petrous ridges sit in the lower third of the orbits."],
+["Skull/sinuses","For a true lateral skull, the interpupillary line is:",["Parallel to the receptor","Perpendicular to the receptor","At 45°","At 37°"],1,"Interpupillary line perpendicular to the receptor, midsagittal plane parallel to it."],
+["Skull/sinuses","The AP axial (Towne) skull projection uses a CR angle of:",["15° cephalad","30° caudad to the OML","37° cephalad","No angle"],1,"30° caudad to the OML (or 37° to the IOML) shows the occipital bone."],
+["Skull/sinuses","For an SMV (submentovertical) view, which line is parallel to the receptor?",["OML","Infraorbitomeatal line (IOML)","Glabellomeatal line","Acanthiomeatal line"],1,"IOML parallel to the receptor, with the CR perpendicular to it. It shows the skull base and the sphenoid sinuses."]
+];
+
+// study cards
+const CARDS = [
+ ["Patient care","18 questions",["Patient rights, informed consent, refusing an exam, HIPAA privacy","Two identifiers before every exam; document everything","Standard precautions for everyone; hand hygiene is #1","Contact (C. diff, MRSA), droplet (flu, within 3 ft), airborne (TB, N95)","Vital signs: pulse 60–100, breathing 12–20, temp 98.6°F / 37°C, BP under 120/80","Emergencies: fainting (lie down, legs up), seizure (protect, don't restrain), low blood sugar (sugar), anaphylaxis (call a code)","Body mechanics and transfers: lock wheels, lead with stronger side"]],
+ ["Radiation physics & biology","12 questions",["X-ray production: bremsstrahlung (most) + characteristic; 99% heat","kVp = quality/penetration; mAs = quantity","Photoelectric = contrast + patient dose; Compton = scatter + tech exposure","Units: Gy absorbed, Sv effective, C/kg (air kerma) exposure","Most sensitive: young, dividing, unspecialized cells (lymphocytes); least: nerve, muscle","Stochastic (cancer, genetic): no threshold. Deterministic (skin, cataracts): threshold","Indirect action through water and free radicals does most of the damage"]],
+ ["Radiation protection","28 questions: the biggest block",["ALARA + time, distance, shielding","Inverse square law: 2× distance = 1/4 the exposure","Limits: 50 mSv/yr worker, 1 mSv/yr public, 0.5 mSv/month fetus, 150 mSv eye lens","Collimate tightly; filtration removes skin-dose photons","High kVp, low mAs lowers dose","Badge at collar outside apron; pregnancy badge at waist under apron","Holding patients: immobilizers first, never pregnant, never routinely you","Ask about pregnancy (LMP) and document"]],
+ ["Image acquisition & evaluation","20 questions",["mAs ↔ receptor exposure; 15% rule for kVp","Density formula: new mAs = old mAs × (new SID² ÷ old SID²)","Sharpness: small focal spot, long SID, short OID, no motion","Distortion: size (magnification) and shape (alignment)","Digital: noise = not enough mAs; window level = brightness, width = contrast","Exposure indicator / deviation index: 0 = on target","Anode heel: thick part under cathode","Grids for parts over 10 cm or above ~60 kVp"]],
+ ["Equipment operation & QA","22 questions",["Grid factors: 5:1=2, 6:1=3, 8:1=4, 12:1=5, 16:1=6","Grid cutoff: off-level, off-center, off-focus, upside-down","AEC: correct chambers, part centered, backup timer","CR = PSP plate + laser; DR indirect = scintillator, direct = selenium","Collimator light within 2% of SID","Tube warm-up; heat limits; focal spot choice","QC: aprons yearly, repeat analysis, artifacts (moiré)"]],
+ ["Procedure modules","20–25 questions each",["Positioning (biggest part): landmarks, CR location and angle, breathing","Anatomy and basic pathology","Judging the image: rotation, centering, what must show","Adapting for trauma, casts, age, body habitus","Grids, AEC and accessories","Podiatric module doesn't cover everything the others do"]]
+];
+$("cards").innerHTML = CARDS.map(([t, w, l]) => `<div class="card"><h3>${t}</h3><div class="w8">${w}</div><ul>${l.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+
+const NUMS = [["Occupational limit","50 mSv / yr","The basic worker limit"],["Public limit","1 mSv / yr","Also students under 18"],["Embryo/fetus","0.5 mSv / month","After pregnancy is declared"],["Lens of eye","150 mSv / yr","Worker limit for the eyes"],["Cumulative","10 mSv × age","Lifetime worker guideline"],["Apron minimum","0.25 mm Pb","0.5 mm is common"],["Primary barrier","1/16 in lead","Secondary is 1/32 in"],["Filtration","2.5 mm Al eq","Above 70 kVp"],["Light field match","±2% of SID","Collimator QC"],["Grid factors","5:1=2 · 6:1=3 · 8:1=4 · 12:1=5 · 16:1=6","mAs change with grids"],["15% rule","+15% kVp = ½ mAs","Keeps exposure the same"],["SID","40 in table · 72 in chest, lateral C-spine","Distance standards"],["Waters","OML 37°","Sinuses"],["Caldwell","15° caudad","Petrous ridges in lower third of orbits"],["Towne","30° caudad to OML","Occipital bone"],["C-spine AP","15–20° cephalad","Opens disk spaces"],["Lumbar obliques","45°","Scottie dog, zygapophyseal joints"],["Ankle mortise","15–20° internal","Opens the mortise"],["AP foot","10° toward heel","CR at base of 3rd metatarsal"],["Chest","10 ribs, 72 in, CR at T7","Good inspiration"]];
+$("nums").innerHTML = NUMS.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("");
+
+const PLAN = [["Day 1","Take the full pre-test once, cold. Don't study first. Your section scores tell you where to start."],["Week 1","Radiation protection and physics (40 of the 100 Core questions). Memorize the numbers table. Retake those sections until you score 85% or better."],["Week 2","Image production: exposure factors, the 15% rule, inverse square math, grids, AEC, digital. Work the math until it's automatic."],["Week 3","Patient care plus your procedure modules: draw the CR location and angle for every view. Retake the full test until you score 85% or better twice in a row."],["Night before","Numbers table only, then sleep. You have 1 hr 55 min for the Core, a bit over a minute a question."]];
+$("steps").innerHTML = PLAN.map(([a, b]) => `<div class="row" style="grid-template-columns:8em minmax(0,1fr);align-items:start"><b style="text-align:start;color:var(--red)">${a}</b><span>${b}</span></div>`).join("");
+
+// quiz
+const CORE_SECS = ["Patient care","Radiation physics & biology","Radiation protection","Image acquisition & evaluation","Equipment operation & QA"];
+let S = null;
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function start(ids) { S = { ids: shuffle(ids), i: 0, picked: {}, ord: Object.fromEntries(ids.map(n => [n, shuffle([0, 1, 2, 3])])) }; draw(); $("test").scrollIntoView({ behavior: "smooth" }); }
+function pickSet(v) { return Q.map((q, i) => i).filter(i => v === "all" || (v === "core" ? CORE_SECS.includes(Q[i][0]) : Q[i][0] === v)); }
+function draw() {
+ const box = $("quiz");
+ if (!S) return;
+ if (S.i >= S.ids.length) return results();
+ const n = S.ids[S.i], [sec, q, ch, ans, why] = Q[n], p = S.picked[n], ord = (S.ord && S.ord[n]) || [0, 1, 2, 3];
+ box.innerHTML = `<div class="qmeta"><span>${esc(sec)}</span><span>Question ${S.i + 1} of ${S.ids.length}</span></div>
+ <div class="prog"><i style="width:${S.i / S.ids.length * 100}%"></i></div>
+ <p class="q">${esc(q)}</p>
+ ${ord.map((k, pos) => `<button type="button" class="opt${p === undefined ? "" : k === ans ? " right" : k === p ? " wrong" : ""}" data-k="${k}" ${p === undefined ? "" : "disabled"}>${"ABCD"[pos]}. ${esc(ch[k])}</button>`).join("")}
+ ${p === undefined ? "" : `<div class="exp"><b>${p === ans ? "Correct." : "Not quite. The answer is " + "ABCD"[ord.indexOf(ans)] + "."}</b> ${esc(why)}</div>
+ <div class="btns"><button class="btn" id="next" type="button">${S.i + 1 < S.ids.length ? "Next question" : "See my score"}</button></div>`}`;
+ box.querySelectorAll(".opt").forEach(b => b.addEventListener("click", () => { S.picked[n] = +b.dataset.k; save(); draw(); $("next")?.focus(); }));
+ $("next")?.addEventListener("click", () => { S.i++; save(); draw(); });
+}
+function results() {
+ const by = {}; let right = 0;
+ S.ids.forEach(n => { const s = Q[n][0]; by[s] = by[s] || [0, 0]; by[s][1]++; if (S.picked[n] === Q[n][3]) { by[s][0]++; right++; } });
+ const pct = Math.round(right / S.ids.length * 100), miss = S.ids.filter(n => S.picked[n] !== Q[n][3]);
+ const worst = Object.entries(by).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1])[0];
+ $("quiz").innerHTML = `<div class="res"><div class="big">${pct}%</div><p>${right} of ${S.ids.length} right. ${pct >= 85 ? "That's exam-ready territory. Keep it there." : pct >= 75 ? "Close. Aim for 85% or better on practice before test day." : "Not there yet. Study the weakest section below first, then retake."}</p>
+ ${Object.entries(by).map(([s, [a, b]]) => `<div class="row"><span>${esc(s)}</span><div class="bar"><i class="${a / b < .75 ? "r" : ""}" style="width:${a / b * 100}%"></i></div><b>${a}/${b}</b></div>`).join("")}
+ ${miss.length ? `<p style="margin-top:12px">Study first: <b>${esc(worst[0])}</b>. Red bars are under 75%.</p>` : ""}
+ <div class="btns">${miss.length ? `<button class="btn" id="redo" type="button">Retake the ${miss.length} I missed</button>` : ""}<button class="btn o" id="again" type="button">Start over</button></div></div>`;
+ $("redo")?.addEventListener("click", () => start(miss));
+ $("again").addEventListener("click", () => start(pickSet($("pick").value)));
+}
+function save() { window.claude?.hot?.snapshot?.(() => S); }
+$("go").addEventListener("click", () => start(pickSet($("pick").value)));
+const boot = d => { if (d && d.ids) { S = d; draw(); } };
+window.claude?.hot?.ready ? window.claude.hot.ready(boot) : boot(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>
